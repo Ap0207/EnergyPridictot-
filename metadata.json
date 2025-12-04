@@ -1,0 +1,5 @@
+{
+  "name": "Copy of EnergyCast Pro",
+  "description": "Advanced energy demand forecasting application. Ingests historical CSV data (2022-2025), trains a linear regression model with seasonal feature engineering, and visualizes predictions against actuals with monthly and weekly aggregations.",
+  "requestFramePermissions": []
+}
